@@ -12,4 +12,4 @@ on:
 
 jobs:
   build:
-    uses: chalharu/workflows/.github/workflows/rust-ci.yaml@4e43ff657e12a2335e9c6658692183e1dd6b04fd # main
+    uses: chalharu/workflows/.github/workflows/rust-ci.yaml@3addbe13ba3932187896bcb8e48a65f0ac23b9d7 # main
