@@ -13,4 +13,4 @@ on:
 
 jobs:
   build:
-    uses: chalharu/workflows/.github/workflows/renovate-ci.yaml@2da62e5c71646c393bcedae0229252bb073b0329 # main
+    uses: chalharu/workflows/.github/workflows/renovate-ci.yaml@babf66f276bb44f048b82a72fad17fc952d1b48d # main
